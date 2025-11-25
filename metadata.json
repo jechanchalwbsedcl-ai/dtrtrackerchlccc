@@ -1,0 +1,7 @@
+{
+  "name": "DTR Tracker CHL CCC V1.0 ",
+  "description": "A comprehensive DTR Maintenance Tracking Application for managing master records, submitting field maintenance reports, and analyzing grid health.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
